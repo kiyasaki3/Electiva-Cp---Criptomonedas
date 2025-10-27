@@ -1,0 +1,27 @@
+
+RESULTADOS Y ANÁLISIS
+---------------------
+Periodo analizado: 2025-10-23 19:32:33.428079 a 2025-10-24 23:25:51.326527
+Criptomonedas analizadas: 100
+Registros totales: 145,800
+
+Top por precio promedio (USD):
+wrapped-bitcoin, coinbase-wrapped-btc, lombard-staked-btc, bitcoin, wrapped-steth.
+
+Mayor volatilidad:
+lombard-staked-btc, bitcoin, coinbase-wrapped-btc.
+
+Mayor subida porcentual:
+chainopera-ai (7.13%).
+
+Mayor caída porcentual:
+figure-heloc (-38.38%).
+
+Promedios por divisa:
+AUD: -0.22%, BRL: -0.29%, CAD: -0.23%, CHF: -0.12%, EUR: -0.21%, GBP: -0.22%, JPY: -0.23%, MXN: -0.08%, USD: -0.23%.
+
+Conclusión:
+El análisis muestra que Bitcoin y sus derivados dominan el mercado tanto en precio
+como en volatilidad, mientras que algunos tokens emergentes presentan
+variaciones extremas en cortos periodos. Los datos respaldan la utilidad
+del pipeline para el monitoreo automatizado y análisis dinámico del mercado.

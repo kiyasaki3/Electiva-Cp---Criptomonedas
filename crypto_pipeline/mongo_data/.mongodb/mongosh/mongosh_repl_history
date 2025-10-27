@@ -1,0 +1,3 @@
+show dbs
+db.prices.countDocuments()
+use crypto_data

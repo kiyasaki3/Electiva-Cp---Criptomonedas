@@ -1,0 +1,4 @@
+2025-10-25 00:26:46,335 [INFO] Pipeline iniciado.
+2025-10-25 00:27:46,342 [INFO] ⏳ Extrayendo precios...
+2025-10-25 00:27:49,827 [INFO] 600 registros guardados en MongoDB.
+2025-10-25 00:27:49,828 [INFO] ✅ Datos guardados correctamente.
